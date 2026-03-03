@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+.env
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Generated outputs
+preds.csv
+actual_next_block.csv
+metrics.txt
+forecast_close.png
+
+# Dataset folder
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
